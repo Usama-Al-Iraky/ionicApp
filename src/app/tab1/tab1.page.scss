@@ -1,0 +1,13 @@
+.btn {
+  padding: 5px;
+  border-radius: 5px;
+  display: inline-flex;
+  justify-items: center;
+  align-items: center;
+  transition: all;
+  transition-duration: 200ms;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}

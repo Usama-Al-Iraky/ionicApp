@@ -1,8 +1,6 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
-    <ion-title>
-      Tab 1
-    </ion-title>
+    <ion-title> Tab 1 </ion-title>
   </ion-toolbar>
 </ion-header>
 
@@ -13,5 +11,25 @@
     </ion-toolbar>
   </ion-header>
 
-  <app-explore-container name="Tab 1 page"></app-explore-container>
+  <button
+    (click)="startForegroundService()"
+    class="btn"
+    style="padding: 5px; margin: 5px"
+  >
+    show
+  </button>
+  <button
+    (click)="updateForegroundService()"
+    class="btn"
+    style="padding: 5px; margin: 5px"
+  >
+    update
+  </button>
+  <button
+    (click)="deleteNotificationChannel()"
+    class="btn"
+    style="padding: 5px; margin: 5px"
+  >
+    delete
+  </button>
 </ion-content>
